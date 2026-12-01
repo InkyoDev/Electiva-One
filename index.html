@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+        content="Gu&iacute;a acad&eacute;mica de fundamentos de programaci&oacute;n web: HTML, CSS, JavaScript, frontend, backend y bases de datos."
+        name="description" />
+    <meta content="#090d12" name="theme-color" />
+    <title>
+        Fundamentos Web | Ingenier&iacute;a en Inform&aacute;tica
+    </title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+    <script defer="" src="script.js">
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido
+    </a>
+    <nav aria-label="Navegaci&oacute;n principal" class="container nav">
+        <a aria-label="InkyoDev, ir al inicio" class="brand" href="#inicio">
+            <span class="brand-mark">
+                &lt;/&gt;
+            </span>
+            <span>
+                Inkyo
+                <span class="brand-accent">
+                    Dev
+                </span>
+            </span>
+        </a>
+        <button aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir men&uacute; de navegaci&oacute;n"
+            class="nav-toggle" type="button">
+            <span>
+            </span>
+            <span>
+            </span>
+            <span>
+            </span>
+        </button>
+        <ul class="nav__list" id="nav-menu">
+            <li>
+                <a class="nav__link" href="#intro">
+                    Definici&oacute;n
+                </a>
+            </li>
+            <li>
+                <a class="nav__link" href="#tecnologias">
+                    Tecnolog&iacute;as
+                </a>
+            </li>
+            <li>
+                <a class="nav__link" href="#integracion">
+                    Conceptos
+                </a>
+            </li>
+            <li>
+                <a class="nav__link" href="#videos">
+                    Videos
+                </a>
+            </li>
+            <li>
+                <a class="nav__link nav__link--cta" href="#academia">
+                    Recursos
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <header class="site-header" id="inicio">
+        <div aria-hidden="true" class="header-rain">
+            <canvas id="matrix-canvas">
+            </canvas>
+            <div class="rain-vignette">
+            </div>
+        </div>
+
+        <div class="hero container">
+            <p class="eyebrow">
+                <span class="status-dot">
+                </span>
+                INGENIER&Iacute;A EN INFORM&Aacute;TICA
+                <span class="eyebrow-line">
+                </span>
+                WEB FUNDAMENTALS
+            </p>
+            <h1 class="hero__title">
+                Los pilares de la
+                <br />
+                <span>
+                    web moderna.
+                </span>
+            </h1>
+            <p class="hero__subtitle">
+                Una gu&iacute;a para comprender las tecnolog&iacute;as, arquitecturas y fundamentos que dan vida a las
+                aplicaciones web.
+            </p>
+            <a class="hero__action" href="#intro">
+                Explorar contenido
+                <span aria-hidden="true">
+                    &darr;
+                </span>
+            </a>
+            <span aria-hidden="true" class="hero__index">
+                01 / 04
+            </span>
+        </div>
+    </header>
+    <main id="contenido">
+        <section class="container section-padding reveal content-section" data-reveal="" id="intro">
+            <h2>
+                &iquest;Qu&eacute; es la programaci&oacute;n web?
+            </h2>
+            <p>
+                En el contexto de la ingenier&iacute;a inform&aacute;tica, la programaci&oacute;n web es la disciplina
+                encargada de dise&ntilde;ar,
+                construir y mantener aplicaciones y plataformas digitales que operan a trav&eacute;s de internet
+                mediante un
+                navegador web. Combina la ingenier&iacute;a de software, las redes y la interacci&oacute;n
+                humano-computadora.
+                A diferencia del software tradicional, la programaci&oacute;n web se basa en una arquitectura
+                cliente-servidor,
+                donde el cliente (frontend) se ejecuta en el navegador del usuario y el servidor (backend) gestiona la
+                l&oacute;gica de negocio, bases de datos y autenticaci&oacute;n.
+                <br />
+                <br />
+                A nivel de arquitectura t&eacute;cnica, se divide en tres &aacute;reas fundamentales:
+            </p>
+            <br />
+            <br />
+            <h2>
+                1. El Frontend: La Cara Visible de la Web
+            </h2>
+            <p>
+                El frontend es la parte de la aplicaci&oacute;n web que los usuarios ven e interact&uacute;an
+                directamente. Es el
+                punto de contacto entre el usuario y la l&oacute;gica de negocio que se ejecuta en el backend. El
+                frontend
+                se encarga de presentar la informaci&oacute;n de manera clara, atractiva y accesible, utilizando
+                tecnolog&iacute;as
+                como HTML para la estructura, CSS para el dise&ntilde;o visual y JavaScript para la interactividad, todo
+                esto
+                para asegurar que la aplicaci&oacute;n sea visualmente atractiva, responsiva (adaptable a
+                m&uacute;ltiples
+                dispositivos) y accesible.
+            </p>
+        </section>
+        <section class="container section-padding content-section" data-reveal="" id="tecnologias">
+            <h2 class="section-heading">
+                Tecnolog&iacute;as fundamentales
+            </h2>
+            <div class="grid-tech">
+                <!-- HTML -->
+                <article class="glass-card reveal">
+                    <h4>
+                        HTML5
+                    </h4>
+                    <p>
+                        Es el
+                        <strong>
+                            esqueleto
+                        </strong>
+                        de la web. Define la estructura y el contenido (t&iacute;tulos,
+                        p&aacute;rrafos, im&aacute;genes).
+                        <br />
+                    </p>
+                    <ul>
+                        <li>
+                            <b>
+                                Conceptos claves:
+                            </b>
+                        </li>
+                        <ul>
+                            <li>
+                                Etiquetas
+                            </li>
+                            <li>
+                                Elementos
+                            </li>
+                            <li>
+                                Atributos
+                            </li>
+                        </ul>
+                    </ul>
+                </article>
+                <!-- CSS -->
+                <article class="glass-card reveal">
+                    <h4>
+                        CSS3
+                    </h4>
+                    <p>
+                        Es la capa est&eacute;tica. Controla el dise&ntilde;o, los colores, las fuentes y la
+                        disposici&oacute;n de los
+                        elementos.
+                        <br />
+                    </p>
+                    <ul>
+                        <li>
+                            <b>
+                                Conceptos claves:
+                            </b>
+                        </li>
+                        <ul>
+                            <li>
+                                Selectores
+                            </li>
+                            <li>
+                                Box Model
+                            </li>
+                            <li>
+                                Flexbox/Grid
+                            </li>
+                        </ul>
+                    </ul>
+                </article>
+                <!-- JavaScript -->
+                <article class="glass-card reveal">
+                    <h4>
+                        JavaScript
+                    </h4>
+                    <p>
+                        Es el motor de interactividad. Permite que la p&aacute;gina responda a acciones del usuario
+                        (clics,
+                        formularios, animaciones).
+                    </p>
+                    <ul>
+                        <li>
+                            <b>
+                                Conceptos claves:
+                            </b>
+                        </li>
+                        <ul>
+                            <li>
+                                Variables
+                            </li>
+                            <li>
+                                Funciones
+                            </li>
+                            <li>
+                                Eventos
+                            </li>
+                        </ul>
+                    </ul>
+                </article>
+                <!-- Card Codigos -->
+                <div class="code-block">
+                    <span class="tag-html">
+                        &lt;article&gt;
+                    </span>
+                    <br />
+                    &nbsp;&nbsp;
+                    <span class="tag-html">
+                        &lt;h1&gt;
+                    </span>
+                    T&iacute;tulo
+                    <span class="tag-html">
+                        &lt;/h1&gt;
+                    </span>
+                    <br />
+                    &nbsp;&nbsp;
+                    <span class="tag-html">
+                        &lt;p&gt;
+                    </span>
+                    Contenido
+                    <span class="tag-html">
+                        &lt;/p&gt;
+                    </span>
+                    <br />
+                    <span class="tag-html">
+                        &lt;/article&gt;
+                    </span>
+                </div>
+                <div class="code-block">
+                    .card {
+                    <br />
+                    &nbsp;&nbsp;display: flex;
+                    <br />
+                    &nbsp;&nbsp;gap: 20px;
+                    <br />
+                    &nbsp;&nbsp;color:
+                    <span class="tag-val">
+                        #00E5FF
+                    </span>
+                    ;
+                    <br />
+                    }
+                </div>
+                <div class="code-block">
+                    <span class="tag-attr">
+                        const
+                    </span>
+                    greet = () =&gt; {
+                    <br />
+                    &nbsp;&nbsp;console.log(
+                    <span class="tag-val">
+                        "Hola Web"
+                    </span>
+                    );
+                    <br />
+                    };
+                    <br />
+                    btn.addEventListener(
+                    <span class="tag-val">
+                        'click'
+                    </span>
+                    , greet);
+                </div>
+            </div>
+        </section>
+        <section class="container section-padding reveal content-section" data-reveal="">
+            <h2>
+                2. Backend: El Motor Detr&aacute;s de Escena
+            </h2>
+            <p>
+                El backend, es el motor l&oacute;gico y el cerebro de la aplicaci&oacute;n, es el entorno donde se
+                ejecutan los
+                procesos que el usuario no ve. Su funci&oacute;n principal es recibir peticiones del navegador,
+                procesarlas
+                (consultando bases de datos o realizando c&aacute;lculos) y devolver una respuesta. Es lo que permite
+                que una
+                web sea "din&aacute;mica". Se ejecuta en servidores y se encarga de procesar datos, gestionar bases de
+                datos,
+                implementar la seguridad y la l&oacute;gica de negocio utilizando lenguajes como Java, Python, PHP o
+                Node.js.
+            </p>
+            <div class="grid-lenguages">
+                <a href="https://codehs.com/documentation/new/java-main-spanish" rel="noopener noreferrer"
+                    target="_blank">
+                    <img alt="Logo de Java " src="img/java.png" />
+                </a>
+                <a href="https://www.php.net/manual/es/index.php" rel="noopener noreferrer" target="_blank">
+                    <img alt="Logo de PHP" src="img/php (1).png" />
+                </a>
+                <a href="https://www.pydocs.site/es/final-tips/official-doc/" rel="noopener noreferrer" target="_blank">
+                    <img alt="Logo de Python" src="img/icons8-python-480.png" />
+                </a>
+                <a href="https://nodejs.org/learn" rel="noopener noreferrer" target="_blank">
+                    <img alt="Logo de Node.js" src="img/nodejs.png" />
+                </a>
+            </div>
+        </section>
+        <section class="container section-padding reveal content-section" data-reveal="">
+            <h2>
+                3. Almacenamiento: Bases de Datos
+            </h2>
+            <p>
+                Una base de datos es el lugar donde se guarda toda la informaci&oacute;n que una aplicaci&oacute;n
+                necesita para
+                funcionar. Es el sistema de almacenamiento que permite guardar, organizar y recuperar datos de manera
+                eficiente para luego ser analizada o transmitida. En el contexto de la programaci&oacute;n web, las
+                bases de
+                datos son esenciales para almacenar informaci&oacute;n de usuarios, productos, transacciones, etc.
+                Sin una base de datos, una aplicaci&oacute;n "olvidar&iacute;a" todo cada vez que refrescas la
+                p&aacute;gina.
+                Existen dos grandes mundos seg&uacute;n c&oacute;mo se organicen los datos.
+            </p>
+            <h3>
+                Bases de Datos Relacionales (RDBMS)
+            </h3>
+            <p>
+                Basadas en el modelo relacional propuesto por Edgar F. Codd. Utilizan el lenguaje SQL (Structured Query
+                Language) y se fundamentan en la teor&iacute;a de conjuntos y el &aacute;lgebra relacional.
+            </p>
+            <ul>
+                <li>
+                    <b>
+                        Estructura
+                    </b>
+                    : Los datos se organizan en entidades (tablas) compuestas por atributos (columnas)
+                    y
+                    tuplas (filas).
+                </li>
+                <li>
+                    <b>
+                        Integridad Referencial
+                    </b>
+                    : Utilizan Foreign Keys (llaves for&aacute;neas) para asegurar que las
+                    relaciones
+                    entre tablas sean consistentes.
+                </li>
+                <li>
+                    <b>
+                        El Est&aacute;ndar ACID
+                    </b>
+                    : Su mayor fortaleza es garantizar transacciones seguras bajo cuatro pilares:
+                    <ol>
+                        <li>
+                            <b>
+                                Atomicidad
+                            </b>
+                            : O se ejecuta toda la transacci&oacute;n o no se ejecuta nada.
+                        </li>
+                        <li>
+                            <b>
+                                Consistencia
+                            </b>
+                            : Los datos siempre pasan de un estado v&aacute;lido a otro.
+                        </li>
+                        <li>
+                            <b>
+                                Aislamiento
+                            </b>
+                            : Las transacciones concurrentes no interfieren entre s&iacute;.
+                        </li>
+                        <li>
+                            <b>
+                                Durabilidad
+                            </b>
+                            : Una vez confirmada, la informaci&oacute;n persiste incluso ante fallos del
+                            sistema.
+                        </li>
+                    </ol>
+                </li>
+            </ul>
+            <div class="code-container">
+                <!-- Header: Lenguaje y Acciones -->
+                <div class="code-header">
+                    <span class="language-label">
+                        SQL
+                    </span>
+                </div>
+                <!-- Body: El código real -->
+                <div class="code-body">
+                    <pre><code><span class="keyword">CREATE TABLE</span> Pedidos (
+                        id <span class="type">SERIAL</span> <span class="keyword">PRIMARY KEY</span>,
+                        monto <span class="type">DECIMAL</span>(<span class="number">10</span>, <span class="number">2</span>),
+                        usuario_id <span class="type">INT</span> <span class="keyword">REFERENCES</span> Usuarios(id)
+                    );</code></pre>
+                </div>
+            </div>
+            <!-- ddddddddddddddddddddddddddddddddddddddddd -->
+            <h3>
+                Bases de Datos NoSQL (Not Only SQL)
+            </h3>
+            <p>
+                Surgieron para resolver problemas de escalabilidad horizontal y flexibilidad que el modelo relacional no
+                pod&iacute;a manejar eficientemente en entornos de Big Data.
+                <br />
+                Existen cuatro categor&iacute;as principales:
+                <br />
+            </p>
+            <ol>
+                <li>
+                    <b>
+                        Documentales (ej. MongoDB)
+                    </b>
+                    : Almacenan datos en documentos BSON/JSON. Ideales para cat&aacute;logos
+                    de
+                    productos o perfiles de usuario donde los campos pueden variar.
+                </li>
+                <li>
+                    <b>
+                        Clave-Valor (ej. Redis)
+                    </b>
+                    : Diccionarios de datos extremadamente r&aacute;pidos. Se usan principalmente
+                    para
+                    Cach&eacute; y gesti&oacute;n de sesiones.
+                </li>
+                <li>
+                    <b>
+                        Orientadas a Grafos (ej. Neo4j)
+                    </b>
+                    : Enfocadas en las relaciones entre nodos. Perfectas para
+                    redes
+                    sociales o motores de recomendaci&oacute;n.
+                </li>
+                <li>
+                    <b>
+                        Columnares (ej. Cassandra)
+                    </b>
+                    : Dise&ntilde;adas para consultas anal&iacute;ticas sobre vol&uacute;menes masivos de
+                    datos.
+                </li>
+            </ol>
+            <div class="code-container json-theme">
+                <div class="code-header">
+                    <span class="language-label">
+                        JSON
+                    </span>
+                    <div class="header-actions">
+                    </div>
+                </div>
+                <div class="code-body">
+                    <pre><code>{
+                    <span class="json-key">"usuario"</span>: <span class="json-string">"Juan Perez"</span>,
+                    <span class="json-key">"hobbies"</span>: [<span class="json-string">"programar"</span>, <span class="json-string">"leer"</span>, <span class="json-string">"gaming"</span>],
+                    <span class="json-key">"configuracion"</span>: {
+                        <span class="json-key">"tema"</span>: <span class="json-string">"oscuro"</span>,
+                        <span class="json-key">"notificaciones"</span>: <span class="json-boolean">true</span>
+                    }
+                    }</code></pre>
+                </div>
+            </div>
+        </section>
+        <section class="container section-padding reveal content-section" data-reveal="" id="integracion">
+            <div class="glass-card" style="border-left: 5px solid var(--accent-cyan);">
+                <h2>
+                    Conceptos que conectan ambos mundos
+                </h2>
+                <p>
+                    Para que el Backend y las Bases de Datos trabajen juntos de forma eficiente, se utilizan estas
+                    herramientas:
+                </p>
+                <br />
+                <ul>
+                    <li>
+                        <b>
+                            APIs (Application Programming Interfaces)
+                        </b>
+                        : Son contratos de comunicaci&oacute;n que permiten
+                        que el frontend y el backend intercambien datos de manera estructurada. Las APIs RESTful y
+                        GraphQL son las m&aacute;s comunes.
+                    </li>
+                    <br />
+                    <li>
+                        <b>
+                            Autenticaci&oacute;n y Autorizaci&oacute;n
+                        </b>
+                        : El backend verifica qui&eacute;n eres (Login) y qu&eacute; tienes
+                        permitido
+                        hacer (Roles).
+                    </li>
+                    <br />
+                    <li>
+                        <b>
+                            ORMs (Object-Relational Mappers)
+                        </b>
+                        : Herramientas que permiten a los desarrolladores
+                        interactuar con bases de datos relacionales utilizando paradigmas orientados a objetos,
+                        permitiendo
+                        escribir consultas a la base de datos usando el lenguaje de programaci&oacute;n en lugar de SQL
+                        puro.
+                        (Ejemplo: Prisma para Node.js o SQLAlchemy para Python).
+                    </li>
+                    <br />
+                    <li>
+                        <b>
+                            Middleware
+                        </b>
+                        : Software que act&uacute;a como intermediario entre el servidor y la base de datos,
+                        gestionando tareas como autenticaci&oacute;n, validaci&oacute;n de datos y manejo de errores.
+                    </li>
+                    <br />
+                    <li>
+                        <b>
+                            Cach&eacute; (Redis)
+                        </b>
+                        : Una base de datos ultrarr&aacute;pida en memoria que guarda datos temporales para
+                        que el
+                        servidor no tenga que consultar la base de datos principal constantemente, acelerando la web.
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="content-section video-section" data-reveal="" id="videos">
+            <h2 class="section-title reveal section-heading">
+                Introducci&oacute;n Multimedia
+            </h2>
+            <div class="video-grid">
+                <!-- HTML -->
+                <div class="reveal">
+                    <p style="margin-bottom: 10px; color: var(--accent-cyan)">
+                        Estructura (HTML)
+                    </p>
+                    <div class="video-container">
+                        <iframe
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                            src="https://www.youtube.com/embed/3nYLTiY5skU" title="HTML5 Tutorial">
+                        </iframe>
+                    </div>
+                </div>
+                <!-- CSS -->
+                <div class="reveal">
+                    <p style="margin-bottom: 10px; color: var(--accent-cyan)">
+                        Estilo (CSS)
+                    </p>
+                    <div class="video-container">
+                        <iframe
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                            src="https://www.youtube.com/embed/wZniZE_l7pE" title="CSS3 Tutorial">
+                        </iframe>
+                    </div>
+                </div>
+                <!-- JAVASCRIPT -->
+                <div class="reveal">
+                    <p style="margin-bottom: 10px; color: var(--accent-cyan)">
+                        L&oacute;gica (JS)
+                    </p>
+                    <div class="video-container">
+                        <iframe
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                            src="https://www.youtube.com/embed/ivdTnPl1QD0" title="JS Tutorial">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="academia">
+        <div class="container">
+            <div class="footer__top">
+                <a class="brand" href="#inicio">
+                    <span class="brand-mark">
+                        &lt;/&gt;
+                    </span>
+                    <span>
+                        Inkyo
+                        <span class="brand-accent">
+                            Dev
+                        </span>
+                    </span>
+                </a>
+                <p class="footer__message">
+                    Construyendo conocimiento,
+                    <br />
+                    una l&iacute;nea de c&oacute;digo a la vez.
+                </p>
+            </div>
+            <div aria-label="Recursos externos" class="footer__links">
+                <a class="footer__link" href="https://developer.mozilla.org/" rel="noopener noreferrer" target="_blank">
+                    MDN Web Docs
+                    <span aria-hidden="true">
+                        &nearrow;
+                    </span>
+                </a>
+                <a class="footer__link" href="https://www.w3.org/" rel="noopener noreferrer" target="_blank">
+                    W3C
+                    <span aria-hidden="true">
+                        &nearrow;
+                    </span>
+                </a>
+                <a class="footer__link" href="https://www.freecodecamp.org/" rel="noopener noreferrer" target="_blank">
+                    freeCodeCamp
+                    <span aria-hidden="true">
+                        &nearrow;
+                    </span>
+                </a>
+            </div>
+            <div class="footer__signature" aria-label="Identidad del proyecto">
+                <span class="footer__signature-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>FUNDAMENTOS WEB</span>
+                <span class="footer__signature-line" aria-hidden="true"></span>
+                <span>APRENDER · CONSTRUIR · INNOVAR</span>
+            </div>
+            <div class="footer__bottom">
+                <p>
+                    &copy;
+                    <span id="current-year">
+                        2026
+                    </span>
+                    Proyecto acad&eacute;mico &middot; Ingenier&iacute;a en Inform&aacute;tica.
+                </p>
+                <p>
+                    Dise&ntilde;ado y desarrollado por
+                    <strong>
+                        Eliel Oliveros
+                    </strong>
+                    .
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
